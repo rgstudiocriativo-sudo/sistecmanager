@@ -1,0 +1,22 @@
+node_modules/
+dist/
+outputs/
+scratch/
+.agent/
+src/components/conven/
+CONVEN_MOBILE_REDESIGN_NOTES.md
+public/Manual Conven - Mobile_*.jpg
+public/celular.png
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+*.log
+*.pid
+vite-dev*.log
+vite-dev*.pid
+
+.DS_Store
+Thumbs.db

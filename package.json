@@ -1,0 +1,21 @@
+{
+  "name": "sistec-manager",
+  "version": "1.0.0",
+  "description": "Sistec Manager Dashboard based on Stitch Design System",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && node deploy.cjs"
+  },
+  "devDependencies": {
+    "basic-ftp": "^5.2.2",
+    "dotenv": "^17.4.2",
+    "ftp-deploy": "^2.4.7",
+    "vite": "^5.4.21"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
